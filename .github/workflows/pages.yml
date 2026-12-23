@@ -47,7 +47,7 @@ jobs:
           assert 'automation-check.html' in ET.tostring(ET.parse(OUT / 'sitemap.xml').getroot(), encoding='unicode')
           PY
       - run: python _build.py
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
   deploy:
@@ -61,4 +61,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
