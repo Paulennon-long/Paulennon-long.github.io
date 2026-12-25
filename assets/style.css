@@ -495,7 +495,13 @@ a {
   border-radius: 7px;
   text-decoration: none;
   color: var(--ink-body);
-  transition: background-color 0.16s ease, color 0.16s ease;
+  transition: color 0.16s ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .archive-link:not(:focus-visible) {
+    transition: background-color 0.28s ease, color 0.16s ease;
+  }
 }
 
 .archive-title {
